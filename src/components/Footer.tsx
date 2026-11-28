@@ -13,6 +13,10 @@ const Footer = () => (
         <div className="flex flex-wrap gap-5 text-[11px] uppercase tracking-[0.2em] text-[#f1e8df]/75">
           <a href={siteConfig.social.instagram} target="_blank" rel="noopener noreferrer">Instagram ↗</a>
           <a href={siteConfig.social.linkedin} target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <a href="https://ar.pinterest.com/pin/771030398751768318/" target="_blank" rel="noopener noreferrer" aria-label="Pinterest" className="inline-flex items-center gap-2">
+            <img src="https://cdn.jsdelivr.net/npm/simple-icons@v15/icons/pinterest.svg" alt="" className="h-4 w-4 brightness-0 invert" loading="lazy" />
+            Pinterest ↗
+          </a>
         </div>
       </div>
       <div className="mt-10 border-t border-white/15 pt-5 text-xs text-[#f1e8df]/45">© {new Date().getFullYear()} {siteConfig.name}</div>
