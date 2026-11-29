@@ -59,6 +59,23 @@ const ThisIsNotAaart = () => (
             <div className="mt-8 grid gap-4 md:grid-cols-2">
               <article className="flex flex-col justify-between border border-[#d8b978]/40 bg-[#2b0c19] p-5">
                 <div>
+                  <p className="text-[10px] uppercase tracking-[0.22em] text-[#d8b978]">Beyond the Page · Rondanini Publishing</p>
+                  <h3 className="mt-3 font-serif text-2xl leading-tight">Leandro A. Cuellar · Author</h3>
+                  <p className="mt-3 text-xs leading-6 text-[#f1e8df]/65">Perfil de autor y selección de publicaciones en Beyond the Page.</p>
+                </div>
+                <a href="https://rondanini.com/beyond-the-page/author/leandro-a-cuellar" target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex self-start border border-[#d8b978]/60 px-4 py-3 text-[10px] uppercase tracking-[0.18em] hover:bg-white/5">Ver perfil de autor ↗</a>
+              </article>
+
+              <article className="flex flex-col justify-between border border-[#d8b978]/40 bg-[#2b0c19] p-5">
+                <div>
+                  <p className="text-[10px] uppercase tracking-[0.22em] text-[#d8b978]">Beyond the Page · Rondanini Publishing</p>
+                  <h3 className="mt-3 font-serif text-2xl leading-tight">A Shakespearean in Boedo</h3>
+                  <p className="mt-3 text-xs leading-6 text-[#f1e8df]/65">Versión en inglés de “Un shakespeareano en Boedo”.</p>
+                </div>
+                <a href="https://rondanini.com/beyond-the-page/a-shakespearean-in-boedo" target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex self-start border border-[#d8b978]/60 px-4 py-3 text-[10px] uppercase tracking-[0.18em] hover:bg-white/5">Leer el relato ↗</a>
+              </article>
+              <article className="flex flex-col justify-between border border-[#d8b978]/40 bg-[#2b0c19] p-5">
+                <div>
                   <p className="text-[10px] uppercase tracking-[0.22em] text-[#d8b978]">Anomalía · Publicación cultural</p>
                   <h3 className="mt-3 font-serif text-2xl leading-tight">Pollería La Esperanza</h3>
                 </div>
