@@ -168,14 +168,14 @@ export const ServiciosPage = () => (
         <p className="max-w-sm text-xs leading-6 text-[#f1e8df]/60">Cada proyecto se ajusta a tus objetivos, necesidades y alcance.</p>
       </div>
       <div className="grid gap-5 lg:grid-cols-3">
-        <article className="flex flex-col border-2 border-[#e6a900] bg-[#f3e8d2] p-6 text-[#211b17] shadow-[5px_5px_0_#e6a900] sm:p-7">
-          <p className="text-[9px] font-black uppercase tracking-[0.25em] text-[#65172d]">01 / Presencia digital</p>
+        <article className="flex flex-col border-2 border-[#e6a900] bg-[#35101f] p-6 text-[#f1e8df] shadow-[5px_5px_0_#65172d] sm:p-7">
+          <p className="text-[9px] font-black uppercase tracking-[0.25em] text-[#d8b978]">01 / Presencia digital</p>
           <h3 className="mt-4 font-serif text-3xl leading-tight">Diseño web + IA</h3>
-          <p className="mt-3 text-sm leading-6 text-[#342b25]/80">Sitios web y landing pages para presentar tu propuesta, generar confianza y convertir visitas en consultas.</p>
-          <p className="mt-6 border-t border-[#211b17]/20 pt-4 text-[10px] font-bold uppercase tracking-[0.18em]">Desde</p>
+          <p className="mt-3 text-sm leading-6 text-[#f1e8df]/75">Sitios web y landing pages para presentar tu propuesta, generar confianza y convertir visitas en consultas.</p>
+          <p className="mt-6 border-t border-white/15 pt-4 text-[10px] font-bold uppercase tracking-[0.18em] text-[#d8b978]">Desde</p>
           <p className="mt-1 font-serif text-3xl">$50.000 <span className="font-sans text-xs font-bold">/ mes</span></p>
-          <p className="mt-1 text-[10px] text-[#342b25]/65">Precio sujeto al alcance del proyecto.</p>
-          <a href="https://wa.me/5491130538404?text=Hola%2C%20quiero%20consultar%20por%20dise%C3%B1o%20web." className="mt-auto inline-flex justify-center border-2 border-[#211b17] bg-[#e6a900] px-4 py-3 mt-6 text-[10px] font-black uppercase tracking-[0.18em] hover:bg-[#211b17] hover:text-[#f3e8d2]">INSERT COIN ↗</a>
+          <p className="mt-1 text-[10px] text-[#f1e8df]/50">Precio sujeto al alcance del proyecto.</p>
+          <a href="https://wa.me/5491130538404?text=Hola%2C%20quiero%20consultar%20por%20dise%C3%B1o%20web." className="mt-auto inline-flex justify-center border-2 border-[#d8b978] bg-[#e6a900] px-4 py-3 mt-6 text-[10px] font-black uppercase tracking-[0.18em] text-[#211b17] hover:bg-[#211b17] hover:text-[#f3e8d2]">INSERT COIN ↗</a>
         </article>
         <article className="flex flex-col border border-[#d8b978]/70 bg-white/[0.045] p-6 sm:p-7">
           <p className="text-[9px] font-black uppercase tracking-[0.25em] text-[#e6a900]">02 / Comunidad y contenidos</p>
