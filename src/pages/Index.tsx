@@ -120,6 +120,19 @@ const Index = () => (
             </div>
           </div>
         </section>
+
+        <section aria-labelledby="un-shakespeareano" className="border-y-2 border-[#d8b978] bg-[#f1e8df] px-6 py-14 text-[#35101f] md:px-10 md:py-20 lg:px-14">
+          <div className="mx-auto max-w-6xl">
+            <p className="text-[10px] font-bold uppercase tracking-[0.35em] text-[#8d3c36]">Relato · Adaptación al inglés</p>
+            <h2 id="un-shakespeareano" className="mt-4 max-w-5xl font-serif text-4xl leading-tight sm:text-5xl lg:text-6xl">Mi relato <em>“Un shakespeareano en Boedo”</em></h2>
+            <p className="mt-5 max-w-3xl text-base leading-8 text-[#35101f]/80 sm:text-lg">Adaptado al inglés por Rondanini Publishing.</p>
+            <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center">
+              <a href="https://youtu.be/AVIp4A5Tchw?si=Wl0fVIIArtlS-01J" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-16 items-center justify-center bg-[#35101f] px-7 py-5 text-center text-sm font-bold uppercase tracking-[0.16em] text-[#f1e8df] transition-colors hover:bg-[#65283c] sm:text-base">Ver adaptación en inglés ↗</a>
+              <a href="https://rondanini.com/beyond-the-page/a-shakespearean-in-boedo" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-16 items-center justify-center border-2 border-[#35101f] px-7 py-5 text-center text-sm font-bold uppercase tracking-[0.16em] text-[#35101f] transition-colors hover:bg-[#35101f] hover:text-[#f1e8df] sm:text-base">Leer el relato ↗</a>
+            </div>
+            <p className="mt-5 text-xs uppercase tracking-[0.18em] text-[#35101f]/60">Rondanini Publishing · Beyond the Page</p>
+          </div>
+        </section>
       </main>
       <Footer />
     </div>
