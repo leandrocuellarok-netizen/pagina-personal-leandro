@@ -131,6 +131,13 @@ const Index = () => (
               <a href="https://rondanini.com/beyond-the-page/a-shakespearean-in-boedo" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-16 items-center justify-center border-2 border-[#35101f] px-7 py-5 text-center text-sm font-bold uppercase tracking-[0.16em] text-[#35101f] transition-colors hover:bg-[#35101f] hover:text-[#f1e8df] sm:text-base">Leer el relato ↗</a>
             </div>
             <p className="mt-5 text-xs uppercase tracking-[0.18em] text-[#35101f]/60">Rondanini Publishing · Beyond the Page</p>
+            <div className="mt-10 border-t border-[#35101f]/20 pt-8">
+              <p className="text-[10px] font-bold uppercase tracking-[0.3em] text-[#8d3c36]">También en Spotify</p>
+              <a href="https://open.spotify.com/episode/0HQWMeWdVe5tTN1ihGH6Dz?si=5wp4VfQnR5anEnYxww-pcQ" target="_blank" rel="noopener noreferrer" aria-label="Escuchar episodio en Spotify" className="mt-4 inline-flex min-h-16 items-center gap-4 bg-[#1DB954] px-7 py-5 text-base font-bold text-[#102318] transition-colors hover:bg-[#19a64b] sm:text-lg">
+                <svg viewBox="0 0 24 24" aria-hidden="true" className="h-9 w-9 fill-current"><path d="M12 0C5.372 0 0 5.372 0 12s5.372 12 12 12 12-5.372 12-12S18.628 0 12 0zm5.49 17.3a.75.75 0 0 1-1.032.247c-2.828-1.728-6.39-2.12-10.585-1.162a.75.75 0 1 1-.334-1.462c4.59-1.048 8.527-.595 11.704 1.345.354.216.466.678.247 1.032zm1.472-3.274a.94.94 0 0 1-1.292.31c-3.237-1.99-8.17-2.566-11.999-1.404a.94.94 0 1 1-.546-1.799c4.373-1.326 9.806-.684 13.527 1.602a.94.94 0 0 1 .31 1.291zm.126-3.41c-3.882-2.306-10.29-2.518-14.004-1.39a1.125 1.125 0 1 1-.654-2.153c4.265-1.295 11.354-1.045 15.836 1.617a1.125 1.125 0 0 1-1.178 1.926z"/></svg>
+                Escuchar en Spotify ↗
+              </a>
+            </div>
           </div>
         </section>
       </main>
