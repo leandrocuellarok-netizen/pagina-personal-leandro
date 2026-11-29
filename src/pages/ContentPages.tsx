@@ -173,7 +173,7 @@ export const ServiciosPage = () => (
           <h3 className="mt-4 font-serif text-3xl leading-tight">Diseño web + IA</h3>
           <p className="mt-3 text-sm leading-6 text-[#342b25]/80">Sitios web y landing pages para presentar tu propuesta, generar confianza y convertir visitas en consultas.</p>
           <p className="mt-6 border-t border-[#211b17]/20 pt-4 text-[10px] font-bold uppercase tracking-[0.18em]">Desde</p>
-          <p className="mt-1 font-serif text-3xl">$30.000 <span className="font-sans text-xs font-bold">/ mes</span></p>
+          <p className="mt-1 font-serif text-3xl">$50.000 <span className="font-sans text-xs font-bold">/ mes</span></p>
           <p className="mt-1 text-[10px] text-[#342b25]/65">Precio sujeto al alcance del proyecto.</p>
           <a href="https://wa.me/5491130538404?text=Hola%2C%20quiero%20consultar%20por%20dise%C3%B1o%20web." className="mt-auto inline-flex justify-center border-2 border-[#211b17] bg-[#e6a900] px-4 py-3 mt-6 text-[10px] font-black uppercase tracking-[0.18em] hover:bg-[#211b17] hover:text-[#f3e8d2]">INSERT COIN ↗</a>
         </article>
