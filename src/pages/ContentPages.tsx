@@ -209,6 +209,17 @@ export const ServiciosPage = () => (
       <a href="https://wa.me/5491130538404?text=Hola%2C%20quiero%20consultar%20por%20capacitaciones%20y%20servicios%20para%20mi%20organizaci%C3%B3n." className="mt-8 inline-flex border-2 border-[#e6a900] bg-[#e6a900] px-6 py-4 text-[10px] font-black uppercase tracking-[0.18em] text-[#211b17] hover:bg-transparent hover:text-[#f1e8df]">Contame qué necesitás ↗</a>
     </section>
     <ServicesTechMarquee/>\n    <ServicesSnake/>
+
+    <section className="border-2 border-[#e6a900] bg-[#f3e8d2] px-6 py-8 text-[#211b17] shadow-[6px_6px_0_#e6a900] sm:px-9">
+      <p className="text-[10px] font-black uppercase tracking-[.28em] text-[#9c3025]">Recomendación · Hosting web</p>
+      <div className="mt-3 flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
+        <div className="max-w-2xl">
+          <h2 className="font-serif text-3xl">Tu próximo proyecto, online.</h2>
+          <p className="mt-2 text-sm leading-6 text-[#342b25]/75">Conocé Hostinger para alojar tu web y poner en marcha tu presencia digital.</p>
+        </div>
+        <a href="https://www.hostinger.com/ar?REFERRALCODE=VAELEANDRHPT" target="_blank" rel="noopener noreferrer" className="inline-flex shrink-0 items-center justify-center border-2 border-[#211b17] bg-[#e6a900] px-6 py-4 text-[10px] font-black uppercase tracking-[.16em] shadow-[3px_3px_0_#211b17] hover:translate-x-px hover:translate-y-px hover:shadow-none">Conocer Hostinger ↗</a>
+      </div>
+    </section>
   </PageShell>
 );
 export const PrensaPage = () => (
