@@ -142,6 +142,23 @@ const Index = () => (
         </section>
       </main>
       <Footer />
+      <a
+        href="https://wa.me/5491145639270?text=MATEO%2C%20QUIERO%20SABER%20POR%20ARREGLO%20DE%20CELULARES"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="MATEO, QUIERO SABER POR ARREGLO DE CELULARES"
+        className="fixed bottom-5 right-5 z-50 block w-28 rounded-md border border-white/20 bg-[#101a2b]/95 p-2 shadow-lg transition hover:scale-105 sm:bottom-7 sm:right-7 sm:w-32"
+      >
+        <img
+          src="https://raw.githubusercontent.com/leandrocuellarok-netizen/pagina-personal-leandro/main/src/assets/MATEO%20CUELLAR.png"
+          alt="CELULARES - TECNOLOGÍA & ARREGLO"
+          className="h-auto w-full rounded-sm"
+          loading="lazy"
+        />
+        <span className="mt-1 block text-center text-[8px] font-semibold leading-tight tracking-wide text-white sm:text-[9px]">
+          Consultas por WhatsApp
+        </span>
+      </a>
     </div>
   </>
 );
