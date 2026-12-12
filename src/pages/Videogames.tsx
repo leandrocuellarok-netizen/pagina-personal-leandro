@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { SEO } from "@/components/SEO";
+import ArcadePacman from "@/components/ArcadePacman";
 
 function Arkanoid() {
   const canvasRef = useRef<HTMLCanvasElement>(null);
@@ -231,6 +232,16 @@ export default function Videogames() {
           <h1 className="mt-3 font-mono text-4xl font-black tracking-wider text-[#ffe078] sm:text-6xl">VIDEOGAMES</h1>
           <p className="mt-3 text-sm text-[#fff0c2]/75">Dos clásicos de los 80. Una sola pantalla. Jugá acá mismo.</p>
         </div>
+        <section aria-labelledby="pacman-title" className="mb-8">
+          <div className="mx-auto max-w-xl">
+            <div className="mb-4 text-center">
+              <p className="font-mono text-[10px] uppercase tracking-[.3em] text-[#65172d]">El clásico que estaba en la portada</p>
+              <h2 id="pacman-title" className="mt-2 font-mono text-2xl font-black tracking-wider text-[#35101c] sm:text-3xl">PAC-MAN ARCADE</h2>
+              <p className="mt-2 text-sm text-[#35101c]/75">Usá las flechas del teclado o los controles de la máquina.</p>
+            </div>
+            <ArcadePacman/>
+          </div>
+        </section>
         <div className="grid items-start gap-6 lg:grid-cols-2 lg:gap-8">
           <Arkanoid/>
           <SpaceInvaders/>
