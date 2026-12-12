@@ -55,7 +55,7 @@ const Index = () => (
             <div className="mx-auto aspect-video w-full overflow-hidden border border-white/15 bg-black shadow-2xl">
               <iframe
                 className="h-full w-full"
-                src="https://www.youtube-nocookie.com/embed/bAQ2NK9ZABk"
+                src="https://www.youtube.com/embed/bAQ2NK9ZABk?rel=0"
                 title="Video de Leandro A. Cuellar"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 referrerPolicy="strict-origin-when-cross-origin"
@@ -64,6 +64,7 @@ const Index = () => (
               />
             </div>
             <a href="https://www.youtube.com/watch?v=bAQ2NK9ZABk" target="_blank" rel="noopener noreferrer" className="mt-4 inline-block text-[10px] uppercase tracking-[0.2em] text-[#d8b978]">Ver video en YouTube ↗</a>
+            <Link to="/videogames" className="mt-6 inline-flex border border-[#d8b978] bg-[#d8b978] px-6 py-3 text-[10px] font-bold uppercase tracking-[0.2em] text-[#35101f] transition-colors hover:bg-[#f1e8df]">Entrar a la sala de videojuegos ↗</Link>
           </div>
         </section>
 
