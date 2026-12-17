@@ -31,7 +31,7 @@ export async function signIn(email: string, password: string) {
   saveSession(session); return session;
 }
 export async function signUp(email: string, password: string) {
-  return request("/auth/v1/signup", { method: "POST", body: JSON.stringify({ email, password }) });
+  return request("/auth/v1/signup", { method: "POST", body: JSON.stringify({ email, password, options: { emailRedirectTo: "https://leandrocuellar.online/panel-prospeccion" } }) });
 }
 export function signOut() { saveSession(null); }
 export type Prospect = {
