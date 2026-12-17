@@ -23,7 +23,9 @@ export default function ProspectingPage() {
   const [loading,setLoading] = useState(false);
   const [query,setQuery] = useState("");
   const [statusFilter,setStatusFilter] = useState("all");
-  const [editing,setEditing] = useState<Partial<Prospect>|null>(null);\n  const [linkedinMessage,setLinkedinMessage] = useState("");\n  useEffect(()=>{ const result=new URLSearchParams(window.location.search).get("linkedin"); if(result==="connected") setLinkedinMessage("LinkedIn conectado correctamente."); else if(result) setLinkedinMessage("No se pudo conectar LinkedIn ("+result+"). Revisá las credenciales y permisos de la aplicación."); },[]);
+  const [editing,setEditing] = useState<Partial<Prospect>|null>(null);
+  const [linkedinMessage,setLinkedinMessage] = useState("");
+  useEffect(()=>{ const result=new URLSearchParams(window.location.search).get("linkedin"); if(result==="connected") setLinkedinMessage("LinkedIn conectado correctamente."); else if(result) setLinkedinMessage("No se pudo conectar LinkedIn ("+result+"). Revisá las credenciales y permisos de la aplicación."); },[]);
 
   async function load(current: Session) {
     setLoading(true); setError("");
@@ -51,7 +53,12 @@ export default function ProspectingPage() {
     catch(e) { setError(e instanceof Error ? e.message : "No se pudo guardar."); }
     finally { setLoading(false); }
   }
-  async function connectLinkedIn() {\n    if(!session) return; setError(""); setLoading(true);\n    try { const response=await fetch("https://qtalgtzvzprwacmsvmkt.supabase.co/functions/v1/linkedin-oauth",{method:"POST",headers:{"Content-Type":"application/json","apikey":"sb_publishable_INmpJw3BCUGILqYNSJerXg_Nfq_4Zh6","Authorization":"Bearer "+session.access_token},body:JSON.stringify({action:"start"})}); const data=await response.json(); if(!response.ok) throw new Error(data.error||"No se pudo iniciar LinkedIn OAuth."); window.location.href=data.auth_url; }\n    catch(e) { setError(e instanceof Error?e.message:"No se pudo conectar LinkedIn."); setLoading(false); }\n  }\n  async function handleDelete(id:string) {
+  async function connectLinkedIn() {
+    if(!session) return; setError(""); setLoading(true);
+    try { const response=await fetch("https://qtalgtzvzprwacmsvmkt.supabase.co/functions/v1/linkedin-oauth",{method:"POST",headers:{"Content-Type":"application/json","apikey":"sb_publishable_INmpJw3BCUGILqYNSJerXg_Nfq_4Zh6","Authorization":"Bearer "+session.access_token},body:JSON.stringify({action:"start"})}); const data=await response.json(); if(!response.ok) throw new Error(data.error||"No se pudo iniciar LinkedIn OAuth."); window.location.href=data.auth_url; }
+    catch(e) { setError(e instanceof Error?e.message:"No se pudo conectar LinkedIn."); setLoading(false); }
+  }
+  async function handleDelete(id:string) {
     if(!session || !window.confirm("¿Eliminar este prospecto?")) return;
     try { await deleteProspect(session.access_token,id); await load(session); }
     catch(e) { setError(e instanceof Error ? e.message : "No se pudo eliminar."); }
@@ -88,7 +95,8 @@ export default function ProspectingPage() {
       <div className="mt-7 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
         {[[Users,"Prospectos",counts.total],[BriefcaseBusiness,"Oportunidades activas",counts.active],[CalendarClock,"Reuniones",counts.meetings],[BriefcaseBusiness,"Clientes",counts.clients]].map(([Icon,title,value]:any)=><article key={title} className="border border-[#d8b978]/25 bg-[#25151d] p-5"><Icon size={17} className="text-[#d8b978]"/><p className="mt-3 text-[10px] uppercase tracking-[.16em] text-[#f5eadc]/55">{title}</p><p className="mt-1 text-3xl font-semibold tabular-nums">{value}</p></article>)}
       </div>
-      {linkedinMessage && <p className="mt-5 border border-[#d8b978]/35 bg-[#25151d] p-3 text-sm text-[#d8b978]">{linkedinMessage}</p>}\n      <section className="mt-8 border border-[#d8b978]/25 bg-[#25151d] p-4 md:p-6">
+      {linkedinMessage && <p className="mt-5 border border-[#d8b978]/35 bg-[#25151d] p-3 text-sm text-[#d8b978]">{linkedinMessage}</p>}
+      <section className="mt-8 border border-[#d8b978]/25 bg-[#25151d] p-4 md:p-6">
         <div className="flex flex-wrap items-center justify-between gap-3"><div><h2 className="font-serif text-2xl">Pipeline comercial</h2><p className="mt-1 text-xs text-[#f5eadc]/55">EEUU · Reino Unido · Europa · Asia-Pacífico</p></div><button className={btnClass} onClick={()=>setEditing({...blank})}><Plus size={14}/> Nuevo prospecto</button></div>
         <div className="mt-5 flex flex-col gap-3 sm:flex-row"><div className="relative flex-1"><Search size={15} className="absolute left-3 top-3 text-[#d8b978]"/><input className={fieldClass+" pl-9"} placeholder="Buscar por nombre, empresa, país..." value={query} onChange={e=>setQuery(e.target.value)}/></div><select className={fieldClass+" sm:max-w-52"} value={statusFilter} onChange={e=>setStatusFilter(e.target.value)}><option value="all">Todos los estados</option>{statuses.map(([v,l])=><option key={v} value={v}>{l}</option>)}</select></div>
         {error && <p role="alert" className="mt-4 text-sm text-red-300">{error}</p>}
