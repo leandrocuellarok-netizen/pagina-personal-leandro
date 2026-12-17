@@ -33,3 +33,6 @@ This integration currently authenticates the LinkedIn identity and stores its pr
 - Prospects and activities are protected by owner-scoped RLS policies.
 - LinkedIn OAuth state and connection tables have RLS enabled and no browser-role grants; only the Edge Function's server-side service role can access them.
 - The publishable key in the frontend is intended to be public. No service-role or LinkedIn client secret is shipped to the browser.
+
+
+The prospecting dashboard is available at the private route listed above.
