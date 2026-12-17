@@ -9,6 +9,7 @@ import { ErrorBoundary } from "@/components/ErrorBoundary";
 import { Analytics } from "@/components/Analytics";
 import Index from "./pages/Index";
 import NotFound from "./pages/NotFound";
+import ProspectingPage from "./pages/ProspectingPage";
 import ProjectPage from "./pages/ProjectPage";
 import Videogames from "./pages/Videogames";
 import ThisIsNotAaart from "./pages/ThisIsNotAaart";
@@ -43,6 +44,7 @@ const App = () => (
               <Route path="/ecosistema-vilanova-group" element={<EcosistemaPage />} />
               <Route path="/yo-soy-el-comunicador-libre" element={<ComunicadorPage />} />
               <Route path="/servicios-profesionales" element={<ServiciosPage />} />
+              <Route path="/panel-prospeccion" element={<ProspectingPage />} />
               <Route path="/proyectos/:slug" element={<ProjectPage />} />
               <Route path="*" element={<NotFound />} />
             </Routes>
