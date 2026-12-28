@@ -1,3 +1,4 @@
+// Rebuild forzar publicación de la versión vigente.
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import { SEO } from "@/components/SEO";
