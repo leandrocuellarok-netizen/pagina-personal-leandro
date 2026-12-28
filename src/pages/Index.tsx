@@ -75,12 +75,12 @@ const Index = () => (
             <p className="mt-5 max-w-3xl text-base leading-8 text-[#f1e8df]/80">Soluciones para marcas, profesionales y organizaciones. Creatividad humana potenciada por inteligencia artificial, con estrategia y dirección personalizada.</p>
             <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {[
-                ["Diseño web + IA by Vilanova AI Solutions","Sitios y landing pages para comunicar, posicionar y convertir. Desde sólo 50 mil pesos mensuales, dependiendo del caso. La IA vino a solucionarte el precio y a mí la existencia."],
-                ["Community Manager · Nivel Dios by Vilanova AI Solutions","Lead / Head of Social Media · +10 años de experiencia. Estrategia, contenidos y gestión de comunidades. Desde sólo 50 mil pesos mensuales, dependiendo del caso. La IA vino a solucionarte el bolsillo y a mí la filosofía de vida."],
-                ["BRANDING by Vilanova AI Solutions","Identidad, posicionamiento, narrativa y universo visual. Desde sólo 50 mil ARS por única vez. Diseño de logotipo nivel GOD, con posibilidad de 3 modificaciones por 50 mil ARS adicionales; o hacelo vos sólo con IA y el brief de branding que te entrego (jaja)."],
-                ["Inteligencia artificial para empresas","Capacitación, automatización y mejora de procesos."],
-                ["Comunicación estratégica","Prensa, reputación, contenidos y comunicación institucional."],
-                ["Conferencias y formación ejecutiva","Talleres y seminarios para equipos y organizaciones."]
+                ["Diseño web + IA by Vilanova AI Solutions","Diseño, publicación y 12 meses de mantenimiento incluidos: $1.050.000 ARS / USD 600. Sitios y landing pages para comunicar, posicionar y convertir. Hosting y dominio no incluidos."],
+                ["Community Manager · Nivel Dios by Vilanova AI Solutions","Lead / Head of Social Media · +10 años de experiencia. Estrategia, contenidos y gestión de comunidades. Desde $440.000 ARS / USD 250 por mes."],
+                ["BRANDING by Vilanova AI Solutions","Identidad, posicionamiento, narrativa y universo visual. Desde $525.000 ARS / USD 300 por única vez. Tres modificaciones adicionales: $100.000 ARS / USD 60."],
+                ["Inteligencia artificial para empresas","Capacitación, automatización y mejora de procesos. Desde $700.000 ARS / USD 400 por capacitación."],
+                ["Comunicación estratégica","Prensa, reputación, contenidos y comunicación institucional. Desde $525.000 ARS / USD 300 por mes."],
+                ["Conferencias y formación ejecutiva","Talleres y seminarios para equipos y organizaciones. Desde $440.000 ARS / USD 250 por encuentro."]
               ].map(([name,description]) => (
                 <article key={name} className="border border-[#d8b978]/50 p-5">
                   <h3 className="font-serif text-xl text-[#f1e8df]">{name}</h3>
