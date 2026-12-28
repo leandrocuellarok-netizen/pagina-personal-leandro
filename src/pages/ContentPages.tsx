@@ -221,6 +221,7 @@ export const ServiciosPage = () => (
           <p className="mt-2 text-sm leading-6 text-[#342b25]/75">Conocé Hostinger para alojar tu web y poner en marcha tu presencia digital.</p>
         </div>
         <p className="mt-4 text-xs leading-5 text-[#342b25]/65">Los importes en pesos son valores de referencia. Los precios en USD se mantienen como referencia de contratación internacional y los valores ARS pueden actualizarse.</p>
+        <p className="mt-4 text-xs leading-5 text-[#342b25]/65">Los importes en pesos son valores de referencia. Los precios en USD se mantienen como referencia de contratación internacional y los valores ARS pueden actualizarse.</p>
         <a href="https://www.hostinger.com/ar?REFERRALCODE=VAELEANDRHPT" target="_blank" rel="noopener noreferrer" className="inline-flex shrink-0 items-center justify-center border-2 border-[#211b17] bg-[#e6a900] px-6 py-4 text-[10px] font-black uppercase tracking-[.16em] shadow-[3px_3px_0_#211b17] hover:translate-x-px hover:translate-y-px hover:shadow-none">Conocer Hostinger ↗</a>
       </div>
     </section>
