@@ -35,6 +35,21 @@ const Index = () => (
           </div>
         </section>
 
+        <section id="articulos-prensa" className="border-y border-white/15 bg-[#35101f] px-6 py-16 md:px-10 md:py-20 lg:px-14">
+          <div className="mx-auto max-w-6xl">
+            <p className="text-[10px] uppercase tracking-[0.35em] text-[#d8b978]">Prensa · Artículos de opinión</p>
+            <h2 className="mt-3 font-serif text-4xl sm:text-5xl">Artículos y colaboraciones</h2>
+            <p className="mt-5 max-w-3xl text-sm leading-7 text-[#f1e8df]/75">Una selección de intervenciones, análisis y artículos publicados en medios periodísticos.</p>
+            <article className="mt-8 max-w-4xl border border-[#d8b978]/50 bg-[#2b0c19] p-6 sm:p-8">
+              <p className="text-[10px] uppercase tracking-[0.25em] text-[#d8b978]">Eccos Multimedios · 29 de diciembre de 2026 · Mundo / Opinión / Política</p>
+              <h3 className="mt-3 font-serif text-2xl leading-snug sm:text-3xl">El comienzo del ataque sobre Cuba: soberanía, poder y el lugar de Argentina</h3>
+              <p className="mt-4 text-sm leading-7 text-[#f1e8df]/75">Artículo de opinión sobre soberanía, política exterior, el alineamiento argentino con Estados Unidos y las tensiones geopolíticas en América Latina.</p>
+              <p className="mt-3 text-xs text-[#f1e8df]/55">Por Leandro A. Cuellar · Profesor de Filosofía y periodista</p>
+              <a href="https://infoeccos.com/comienzo-ataque-cuba-soberania-poder-argentina/" target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex border border-[#d8b978] bg-[#d8b978] px-5 py-3 text-[10px] font-bold uppercase tracking-[0.18em] text-[#35101f] transition-colors hover:bg-[#f1e8df]">Leer artículo en Eccos Multimedios ↗</a>
+            </article>
+          </div>
+        </section>
+
         <section aria-label="Tecnologías y plataformas" className="overflow-hidden border-y-2 border-[#e6a900] bg-[#f3e8d2] py-6 text-[#211b17]">
           <style>{`@keyframes home-tech-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}.home-tech-track{animation:home-tech-scroll 38s linear infinite;width:max-content}.home-tech-marquee:hover .home-tech-track{animation-play-state:paused}@media(prefers-reduced-motion:reduce){.home-tech-track{animation:none}}`}</style>
           <p className="mb-4 text-center text-[9px] font-black uppercase tracking-[.25em] text-[#65172d]">Tecnologías y plataformas del ecosistema digital</p>
@@ -125,21 +140,6 @@ const Index = () => (
                 </div>
               </article>
             </div>
-          </div>
-        </section>
-
-        <section id="articulos-prensa" className="border-y border-white/15 bg-[#35101f] px-6 py-16 md:px-10 md:py-20 lg:px-14">
-          <div className="mx-auto max-w-6xl">
-            <p className="text-[10px] uppercase tracking-[0.35em] text-[#d8b978]">Prensa · Artículos de opinión</p>
-            <h2 className="mt-3 font-serif text-4xl sm:text-5xl">Artículos y colaboraciones</h2>
-            <p className="mt-5 max-w-3xl text-sm leading-7 text-[#f1e8df]/75">Una selección de intervenciones, análisis y artículos publicados en medios periodísticos.</p>
-            <article className="mt-8 max-w-4xl border border-[#d8b978]/50 bg-[#2b0c19] p-6 sm:p-8">
-              <p className="text-[10px] uppercase tracking-[0.25em] text-[#d8b978]">Eccos Multimedios · 29 de diciembre de 2026 · Mundo / Opinión / Política</p>
-              <h3 className="mt-3 font-serif text-2xl leading-snug sm:text-3xl">El comienzo del ataque sobre Cuba: soberanía, poder y el lugar de Argentina</h3>
-              <p className="mt-4 text-sm leading-7 text-[#f1e8df]/75">Artículo de opinión sobre soberanía, política exterior, el alineamiento argentino con Estados Unidos y las tensiones geopolíticas en América Latina.</p>
-              <p className="mt-3 text-xs text-[#f1e8df]/55">Por Leandro A. Cuellar · Profesor de Filosofía y periodista</p>
-              <a href="https://infoeccos.com/comienzo-ataque-cuba-soberania-poder-argentina/" target="_blank" rel="noopener noreferrer" className="mt-6 inline-flex border border-[#d8b978] bg-[#d8b978] px-5 py-3 text-[10px] font-bold uppercase tracking-[0.18em] text-[#35101f] transition-colors hover:bg-[#f1e8df]">Leer artículo en Eccos Multimedios ↗</a>
-            </article>
           </div>
         </section>
 
