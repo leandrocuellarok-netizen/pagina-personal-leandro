@@ -165,7 +165,7 @@ export const ServiciosPage = () => (
     <section className="space-y-6">
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div><p className="text-[10px] uppercase tracking-[0.3em] text-[#d8b978]">Elegí tu punto de partida</p><h2 className="mt-2 font-serif text-3xl sm:text-4xl">Soluciones para poner en marcha</h2></div>
-        <p className="max-w-sm text-xs leading-6 text-[#f1e8df]/60">Cada proyecto se ajusta a tus objetivos, necesidades y alcance.</p>
+        <div className="text-right"><p className="text-[10px] font-bold uppercase tracking-[0.18em] text-[#e6a900]">Tarifas actualizadas · Diciembre 2026</p><p className="mt-1 max-w-sm text-xs leading-6 text-[#f1e8df]/60">Valores de referencia en ARS y USD. Cada proyecto se ajusta a tus objetivos, necesidades y alcance.</p></div>
       </div>
       <div className="grid gap-5 lg:grid-cols-3">
         <article className="flex flex-col border-2 border-[#e6a900] bg-[#35101f] p-6 text-[#f1e8df] shadow-[5px_5px_0_#65172d] sm:p-7">
