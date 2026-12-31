@@ -172,10 +172,7 @@ export const ServiciosPage = () => (
           <p className="text-[9px] font-black uppercase tracking-[0.25em] text-[#d8b978]">01 / Presencia digital</p>
           <h3 className="mt-4 font-serif text-3xl leading-tight">Diseño web + IA</h3>
           <p className="mt-3 text-sm leading-6 text-[#f1e8df]/75">Sitios web y landing pages para presentar tu propuesta, generar confianza y convertir visitas en consultas.</p>
-          <p className="mt-6 border-t border-white/15 pt-4 text-[10px] font-bold uppercase tracking-[0.18em] text-[#d8b978]">Precio total del paquete</p>
-          <p className="mt-1 font-serif text-3xl">$1.050.000 <span className="font-sans text-xs font-bold">ARS</span></p>
-          <p className="mt-1 font-sans text-lg font-semibold text-[#d8b978]">USD 600</p>
-          <p className="mt-2 text-xs leading-5 text-[#f1e8df]/70">Incluye diseño, desarrollo, publicación y 12 meses de mantenimiento técnico. Hosting y dominio se abonan aparte. Precio inicial sujeto al alcance.</p>
+          <p className="mt-6 border-t border-white/15 pt-4 text-xs leading-5 text-[#f1e8df]/70">Incluye diseño, desarrollo, publicación y 12 meses de mantenimiento técnico. Hosting y dominio se abonan aparte. Presupuesto según alcance.</p>
           <a href="https://wa.me/5491130538404?text=Hola%2C%20quiero%20consultar%20por%20dise%C3%B1o%20web." className="mt-auto inline-flex justify-center border-2 border-[#d8b978] bg-[#e6a900] px-4 py-3 mt-6 text-[10px] font-black uppercase tracking-[0.18em] text-[#211b17] hover:bg-[#211b17] hover:text-[#f3e8d2]">INSERT COIN ↗</a>
         </article>
         <article className="flex flex-col border border-[#d8b978]/70 bg-white/[0.045] p-6 sm:p-7">
@@ -183,20 +180,14 @@ export const ServiciosPage = () => (
           <h3 className="mt-4 font-serif text-3xl leading-tight">Community Manager</h3>
           <p className="mt-2 text-[9px] font-bold uppercase tracking-[0.16em] text-[#d8b978]">Lead / Head of Social Media · +10 años</p>
           <p className="mt-4 text-sm leading-6 text-[#f1e8df]/75">Estrategia, planificación, contenidos y gestión de comunidades para que tus redes tengan dirección y consistencia.</p>
-          <p className="mt-6 border-t border-white/15 pt-4 text-[10px] font-bold uppercase tracking-[0.18em] text-[#d8b978]">Desde</p>
-          <p className="mt-1 font-serif text-3xl">$440.000 <span className="font-sans text-xs font-bold">ARS / mes</span></p>
-          <p className="mt-1 text-lg font-semibold text-[#d8b978]">USD 250 / mes</p>
-          <p className="mt-1 text-[10px] text-[#f1e8df]/50">Precio sujeto al alcance y volumen de contenidos.</p>
+          <p className="mt-6 border-t border-white/15 pt-4 text-xs leading-5 text-[#f1e8df]/70">Presupuesto mensual según alcance y volumen de contenidos.</p>
           <a href="https://wa.me/5491130538404?text=Hola%2C%20quiero%20consultar%20por%20Community%20Manager." className="mt-auto inline-flex justify-center border border-[#d8b978] px-4 py-3 mt-6 text-[10px] font-black uppercase tracking-[0.18em] hover:bg-[#e6a900] hover:text-[#211b17]">INSERT COIN ↗</a>
         </article>
         <article className="flex flex-col border border-[#d8b978]/70 bg-white/[0.045] p-6 sm:p-7">
           <p className="text-[9px] font-black uppercase tracking-[0.25em] text-[#e6a900]">03 / Identidad de marca</p>
           <h3 className="mt-4 font-serif text-3xl leading-tight">Branding</h3>
           <p className="mt-3 text-sm leading-6 text-[#f1e8df]/75">Identidad, posicionamiento, narrativa y universo visual. Una marca reconocible empieza por una idea clara.</p>
-          <p className="mt-6 border-t border-white/15 pt-4 text-[10px] font-bold uppercase tracking-[0.18em] text-[#d8b978]">Desde · pago único</p>
-          <p className="mt-1 font-serif text-3xl">$525.000 <span className="font-sans text-xs font-bold">ARS</span></p>
-          <p className="mt-1 text-lg font-semibold text-[#d8b978]">USD 300</p>
-          <p className="mt-2 text-[10px] leading-5 text-[#f1e8df]/60">Incluye diseño de logotipo y brief estratégico. Tres modificaciones adicionales: $100.000 ARS / USD 60.</p>
+          <p className="mt-6 border-t border-white/15 pt-4 text-xs leading-5 text-[#f1e8df]/70">Incluye diseño de logotipo y brief estratégico. Las modificaciones adicionales se presupuestan por separado.</p>
           <a href="https://wa.me/5491130538404?text=Hola%2C%20quiero%20consultar%20por%20branding." className="mt-auto inline-flex justify-center border border-[#d8b978] px-4 py-3 mt-6 text-[10px] font-black uppercase tracking-[0.18em] hover:bg-[#e6a900] hover:text-[#211b17]">INSERT COIN ↗</a>
         </article>
       </div>
@@ -205,9 +196,9 @@ export const ServiciosPage = () => (
     <section className="border-y border-white/15 py-10">
       <p className="text-[10px] uppercase tracking-[0.3em] text-[#d8b978]">También podemos trabajar juntos en</p>
       <div className="mt-6 grid gap-6 md:grid-cols-3">
-        <div><h3 className="font-serif text-2xl">IA para empresas</h3><p className="mt-2 text-sm leading-7 text-[#f1e8df]/70">Capacitación práctica, prompts, automatización y rediseño de tareas para incorporar IA con criterio, seguridad y objetivos medibles.</p><p className="mt-3 text-sm font-semibold text-[#d8b978]">Desde $700.000 ARS / USD 400 por capacitación.</p></div>
-        <div><h3 className="font-serif text-2xl">Comunicación estratégica</h3><p className="mt-2 text-sm leading-7 text-[#f1e8df]/70">Comunicación institucional, prensa, reputación, narrativa de marca y contenidos para conectar con tus públicos.</p><p className="mt-3 text-sm font-semibold text-[#d8b978]">Desde $525.000 ARS / USD 300 por mes.</p></div>
-        <div><h3 className="font-serif text-2xl">Conferencias y formación</h3><p className="mt-2 text-sm leading-7 text-[#f1e8df]/70">Charlas y talleres sobre IA, cultura digital, filosofía de la tecnología y transformaciones del trabajo.</p><p className="mt-3 text-sm font-semibold text-[#d8b978]">Desde $440.000 ARS / USD 250 por encuentro.</p></div>
+        <div><h3 className="font-serif text-2xl">IA para empresas</h3><p className="mt-2 text-sm leading-7 text-[#f1e8df]/70">Capacitación práctica, prompts, automatización y rediseño de tareas para incorporar IA con criterio, seguridad y objetivos medibles.</p></div>
+        <div><h3 className="font-serif text-2xl">Comunicación estratégica</h3><p className="mt-2 text-sm leading-7 text-[#f1e8df]/70">Comunicación institucional, prensa, reputación, narrativa de marca y contenidos para conectar con tus públicos.</p></div>
+        <div><h3 className="font-serif text-2xl">Conferencias y formación</h3><p className="mt-2 text-sm leading-7 text-[#f1e8df]/70">Charlas y talleres sobre IA, cultura digital, filosofía de la tecnología y transformaciones del trabajo.</p></div>
       </div>
       <a href="https://wa.me/5491130538404?text=Hola%2C%20quiero%20consultar%20por%20capacitaciones%20y%20servicios%20para%20mi%20organizaci%C3%B3n." className="mt-8 inline-flex border-2 border-[#e6a900] bg-[#e6a900] px-6 py-4 text-[10px] font-black uppercase tracking-[0.18em] text-[#211b17] hover:bg-transparent hover:text-[#f1e8df]">Contame qué necesitás ↗</a>
     </section>
